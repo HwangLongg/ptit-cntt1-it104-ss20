@@ -1,0 +1,12 @@
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.message.error {
+  color: red;
+}
+
+.message.success {
+  color: green;
+}

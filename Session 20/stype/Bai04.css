@@ -1,0 +1,21 @@
+.page-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.page-container h2 {
+  margin-bottom: 15px;
+}
+
+.page-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}

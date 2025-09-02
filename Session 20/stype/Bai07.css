@@ -1,0 +1,31 @@
+.counter-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.counter-title {
+  font-size: 40px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.button-group button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: 2px solid #444;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button-group button:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+}
